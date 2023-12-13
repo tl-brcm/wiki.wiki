@@ -152,21 +152,21 @@ EOF'
 ```
 
 
-1. **Installing `kubectl`:**
+Installing `kubectl`
 
-   Update package listings for the latest version of the repository:
-   ```bash
-   sudo apt-get update
-   ```
+Update package listings for the latest version of the repository:
+```bash
+sudo apt-get update
+```
 
-   Install `kubectl`:
-   ```bash
+Install `kubectl`:
+```bash
 sudo apt-get install -y apt-transport-https ca-certificates curl
 curl -fsSL https://pkgs.k8s.io/core:/stable:/v1.28/deb/Release.key | sudo gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring.gpg
 echo 'deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/v1.28/deb/ /' | sudo tee /etc/apt/sources.list.d/kubernetes.list
 sudo apt-get update
 sudo apt-get install -y kubectl
-   ```
+```
 
 Add the key file to your `.kube/config`
 Details steps: 
@@ -191,22 +191,21 @@ Reload shell and test the kubectl
 kubectl get nodes
 ```
 
-2. **Installing Helm:**
-
-   First, download Helm's installation script from the official source:
-   ```bash
-   curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3
-   ```
+Installing Helm
+First, download Helm's installation script from the official source:
+```bash
+curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3
+```
 
    Next, make the script executable:
-   ```bash
-   chmod 700 get_helm.sh
-   ```
+```bash
+chmod 700 get_helm.sh
+```
 
    Finally, run the script to install Helm:
-   ```bash
-   ./get_helm.sh
-   ```
+```bash
+./get_helm.sh
+```
 
 
 
@@ -318,17 +317,11 @@ h install k2 --version 7.17.3 elastic/kibana -n logging  -f ../logging/kibana-va
 Example Content of the kibana-values.yaml:
 ```
 ingress:
-
   enabled: true
-
   classsName: nginx
-
   hosts:
-
   - host: k2.k3s.demo
-
     paths:
-
     - path: /
 ```
 ## Troubleshooting
