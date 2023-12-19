@@ -5,6 +5,7 @@
 - Ensure you have SiteMinder Policy Server and Web Agent version 12.8.04 or higher.
 - A 64-bit Operating System (Windows or Linux) is required.
 - Java version 1.8 or higher is necessary.
+- Session store is enabled from policy server
 
 **Note:** If your SiteMinder version is below the required level, please upgrade by following these steps. If assistance is needed, feel free to contact our Support team.
 - [Upgrade Policy Server Instructions](https://techdocs.broadcom.com/us/en/symantec-security-software/identity-security/siteminder/12-8/upgrading/in-place-upgrade/upgrade-policy-store.html)
