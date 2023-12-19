@@ -408,6 +408,6 @@ ubuntu@k3s-client:~/development/sm-container/build$ k describe nodes | grep memo
 ```
 
 ## What's next
-Review the [[NFS for SM Container]] to get prepare for the deployment of SM container. 
+Review the [[../POC/NFS for SM Container]] to get prepare for the deployment of SM container. 
 
 
