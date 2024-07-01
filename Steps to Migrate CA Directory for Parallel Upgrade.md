@@ -1,7 +1,7 @@
 
 1. **Install the new CA Directory** by following the documentation.
 
-2. **Create a new DSA instance** with the same prefix as the previous one:
+2. From the new server, **Create a new DSA instance** with the same prefix as the previous one:
    ```sh
    dxnewdsa new_directory 4389 "ou=siteminder,o=demo,c=us"
    ```
